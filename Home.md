@@ -1,4 +1,3 @@
-# Home
 Welcome to Sequnce Planner (from now on called SP) and to the sp-control wiki!
 
 # Getting Started With Sequence Planner
